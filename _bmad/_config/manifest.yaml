@@ -1,28 +1,41 @@
 installation:
-  version: 6.3.0
-  installDate: 2026-04-10T09:44:53.051Z
-  lastUpdated: 2026-04-10T09:44:53.051Z
+  version: 6.6.0
+  installDate: 2026-05-02T14:19:03.811Z
+  lastUpdated: 2026-05-02T14:19:03.811Z
 modules:
   - name: core
-    version: 6.3.0
-    installDate: 2026-04-10T09:44:43.480Z
-    lastUpdated: 2026-04-10T09:44:53.043Z
+    version: 6.6.0
+    installDate: 2026-05-02T14:18:58.074Z
+    lastUpdated: 2026-05-02T14:19:03.410Z
     source: built-in
     npmPackage: null
     repoUrl: null
   - name: bmm
-    version: 6.3.0
-    installDate: 2026-04-10T09:44:45.765Z
-    lastUpdated: 2026-04-10T09:44:53.044Z
+    version: 6.6.0
+    installDate: 2026-05-02T14:18:58.018Z
+    lastUpdated: 2026-05-02T14:19:03.412Z
     source: built-in
     npmPackage: null
     repoUrl: null
   - name: tea
-    version: 1.7.2
-    installDate: 2026-04-10T09:44:52.089Z
-    lastUpdated: 2026-04-10T09:44:53.051Z
+    version: v1.15.1
+    installDate: 2026-05-02T14:18:59.756Z
+    lastUpdated: 2026-05-02T14:19:03.545Z
     source: external
     npmPackage: bmad-method-test-architecture-enterprise
     repoUrl: https://github.com/bmad-code-org/bmad-method-test-architecture-enterprise
+    channel: stable
+    sha: 7c94bdc6e3d2c8c3cad09eb0a32a42fade0e9079
+  - name: wds
+    version: v0.1.0
+    installDate: 2026-05-02T14:19:00.400Z
+    lastUpdated: 2026-05-02T14:19:03.811Z
+    source: community
+    npmPackage: bmad-method-wds-expansion
+    repoUrl: https://github.com/bmad-code-org/bmad-method-wds-expansion
+    channel: stable
+    sha: 50312755ca93d6667f9a9087cfe72cfd378b5329
+    registryApprovedTag: v0.1.0
 ides:
   - claude-code
+  - codex
